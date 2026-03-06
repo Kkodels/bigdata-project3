@@ -1,0 +1,24 @@
+# Hadoop binaries (Windows)
+hadoop/
+
+# Spark metadata
+data/clean/parquet/.*.crc
+data/clean/parquet/_SUCCESS
+data/serving/**/.*.crc
+data/serving/**/_SUCCESS
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Temp files
+*.tmp
+extract_pdf.py
+pdf_output.txt
+pdf_content.txt
